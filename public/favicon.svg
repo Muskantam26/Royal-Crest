@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Premium Metallic Gold Gradient -->
+    <linearGradient id="gold" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bf953f" />
+      <stop offset="25%" stop-color="#fcf6ba" />
+      <stop offset="50%" stop-color="#b38728" />
+      <stop offset="75%" stop-color="#fbf5b7" />
+      <stop offset="100%" stop-color="#aa771c" />
+    </linearGradient>
+  </defs>
+  <!-- Background circle for luxury branding feel -->
+  <circle cx="256" cy="256" r="240" fill="#0a0a0a" stroke="url(#gold)" stroke-width="12" />
+  
+  <!-- Main Crown Body -->
+  <path d="M 130 366 L 382 366 L 420 206 L 330 276 L 256 146 L 182 276 L 92 206 Z" 
+        fill="url(#gold)" 
+        stroke-linejoin="round" />
+  
+  <!-- Arch base / Jewels band -->
+  <path d="M 130 346 H 382" stroke="#0a0a0a" stroke-width="6" stroke-linecap="round" />
+  <path d="M 130 366 H 382" stroke="#0a0a0a" stroke-width="8" stroke-linecap="round" />
+  
+  <!-- Crown Jewels (Circles on peaks) -->
+  <circle cx="92" cy="206" r="14" fill="url(#gold)" stroke="#0a0a0a" stroke-width="3" />
+  <circle cx="256" cy="146" r="18" fill="url(#gold)" stroke="#0a0a0a" stroke-width="4" />
+  <circle cx="420" cy="206" r="14" fill="url(#gold)" stroke="#0a0a0a" stroke-width="3" />
+  
+  <!-- Base Jewels -->
+  <circle cx="160" cy="356" r="6" fill="#ffffff" />
+  <circle cx="208" cy="356" r="6" fill="#ffffff" />
+  <circle cx="256" cy="356" r="6" fill="#ffffff" />
+  <circle cx="304" cy="356" r="6" fill="#ffffff" />
+  <circle cx="352" cy="356" r="6" fill="#ffffff" />
+</svg>

@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-50: #FAF6E8;
+  --color-gold-100: #F4EBC6;
+  --color-gold-200: #E9D793;
+  --color-gold-300: #DEC25F;
+  --color-gold-400: #D4AF37; /* Royal Accent Gold */
+  --color-gold-500: #C5A880; /* Warm Champagne Gold */
+  --color-gold-600: #B8860B; /* Deep Amber Gold */
+  --color-gold-700: #996515; /* Burnished Gold */
+  --color-gold-800: #70470A;
+  --color-gold-900: #482C05;
+  
+  --color-dark-50: #2C2C2C;
+  --color-dark-100: #222222;
+  --color-dark-200: #1C1C1C;
+  --color-dark-300: #161616;
+  --color-dark-400: #121212;
+  --color-dark-500: #0E0E0E;
+  --color-dark-600: #0A0A0A;
+  --color-dark-700: #070707; /* Obsidian Dark Base */
+  --color-dark-800: #050505;
+  --color-dark-900: #020202;
+  
+  --font-serif: "Playfair Display", "Cinzel", Georgia, serif;
+  --font-sans: "Montserrat", "Inter", sans-serif;
+}
+
+@utility glass-card {
+  background: rgba(18, 18, 18, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.08);
+}
+
+@utility glass-card-hover {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  &:hover {
+    background: rgba(26, 26, 26, 0.85);
+    border-color: rgba(212, 175, 55, 0.25);
+    box-shadow: 0 20px 40px -15px rgba(212, 175, 55, 0.15);
+    transform: translateY(-4px);
+  }
+}
+
+@utility gold-gradient-text {
+  background: linear-gradient(135deg, #F5C75D 0%, #D4AF37 50%, #C5A880 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@utility gold-gradient-bg {
+  background: linear-gradient(135deg, #F5C75D 0%, #D4AF37 50%, #C5A880 100%);
+}
+
+@utility gold-gradient-border {
+  border-image: linear-gradient(135deg, #F5C75D 0%, #D4AF37 50%, #C5A880 100%) 1;
+}
+
+@utility custom-scrollbar {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: #070707;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: #c5a88033;
+    border-radius: 3px;
+  }
+  &::-webkit-scrollbar-thumb:hover {
+    background: #D4AF37;
+  }
+}
+
+/* Custom Base Styling overrides */
+html, body {
+  background-color: #070707;
+  color: #E5E5E5;
+  font-family: "Montserrat", "Inter", sans-serif;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* Google Fonts Imports via font-face or link will be done in index.html, but let's ensure styling is flawless */
+h1, h2, h3, h4, h5, h6, .font-serif-luxury {
+  font-family: "Playfair Display", "Cinzel", Georgia, serif;
+  letter-spacing: 0.05em;
+}
+
+/* Swiper Slider Luxury Customizations */
+.swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.3) !important;
+  opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #D4AF37 !important;
+  width: 24px !important;
+  border-radius: 4px !important;
+  transition: all 0.3s ease !important;
+}
+
+.swiper-button-next, .swiper-button-prev {
+  color: #D4AF37 !important;
+}
+
+/* Toast Notifications Luxury Customizations */
+.toast-luxury {
+  background: #121212 !important;
+  color: #E5E5E5 !important;
+  border: 1px solid rgba(212, 175, 55, 0.2) !important;
+  border-radius: 4px !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
+  font-family: "Montserrat", sans-serif !important;
+}
